@@ -1,1 +1,1 @@
-![](https://logodix.com/logo/505798.jpg)
+![](https://logodix.com/logo/505816.png)
